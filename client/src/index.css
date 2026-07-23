@@ -1,0 +1,68 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Montserrat:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #C9A876;
+  --color-primary-light: #E5C89A;
+  --color-primary-dark: #AA8855;
+
+  --color-brand-dark: #1A2E28;
+  --color-brand-forest: #1A2F23;
+  --color-brand-obsidian: #0C0F0D;
+
+  --color-cream: #F5F1EA;
+  --color-darkBg: #111412;
+
+  --color-surface: #111412;
+  --color-surface-dim: #111412;
+  --color-surface-bright: #373a37;
+  --color-surface-container: #1D201E;
+  --color-surface-low: #191C1A;
+  --color-surface-high: #282B28;
+
+  --font-display: "Playfair Display", serif;
+  --font-sans: "Montserrat", "Inter", sans-serif;
+
+  --radius-default: 0px;
+  --radius-sm: 0px;
+  --radius-md: 0px;
+  --radius-lg: 0px;
+  --radius-xl: 0px;
+}
+
+body {
+  background-color: #FDFCF9;
+  color: #1e293b;
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
+}
+
+@utility glassy-nav {
+  background: linear-gradient(to right, rgba(26, 46, 40, 0.8), rgba(12, 15, 13, 0.9));
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+}
+
+@utility text-shadow {
+  text-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+}
+
+@utility glass-card {
+  background: rgba(26, 47, 35, 0.4);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+@utility no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
